@@ -1,4 +1,4 @@
-# Chitra — Romantic Animated Birthday Website
+# — Romantic Animated Birthday Website
 
 A responsive, single-page birthday experience mixing a romantic cinematic layout with modern motion design.
 
