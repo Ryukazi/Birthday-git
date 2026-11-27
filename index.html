@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#120b22">
+  <title>For Chitra — Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="orb orb-c"></div></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <nav class="topbar">
+    <a class="brand" href="#home">C<span>♥</span></a>
+    <div class="nav-links"><a href="#letter">A letter</a><a href="#memories">Memories</a><a href="#wish">A wish</a></div>
+    <button id="musicToggle" class="music-btn" aria-label="Toggle music"><span class="music-bars"><i></i><i></i><i></i><i></i></span><span id="musicLabel">Play music</span></button>
+  </nav>
+
+  <div class="countdown-screen" id="countdownScreen">
+    <div class="countdown-card">
+      <p class="eyebrow">A SURPRISE IS WAITING FOR YOU</p>
+      <p class="script-intro">until your special day</p>
+      <h1>For <em>Chitra</em> ♡</h1>
+      <p class="countdown-copy">Your birthday surprise will open at midnight in Cambodia.</p>
+      <div class="countdown-clock"><div><b id="cdDays">00</b><span>DAYS</span></div><div><b id="cdHours">00</b><span>HOURS</span></div><div><b id="cdMinutes">00</b><span>MINUTES</span></div><div><b id="cdSeconds">00</b><span>SECONDS</span></div></div>
+      <p class="countdown-foot">MADE WITH LOVE · DENISH</p>
+    </div>
+  </div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE WORLD MADE FOR YOU <span class="eyebrow-line"></span></p>
+        <p class="script-intro">to my favourite person</p>
+        <h1>Happy Birthday,<br><em>Chitra</em><span class="title-heart">♥</span></h1>
+        <p class="hero-sub">Today, the world gets a little brighter<br>because you were born.</p>
+        <a class="primary-btn" href="#letter">Open your surprise <span>↗</span></a>
+        <div class="hero-foot"><span class="tiny-star">✦</span> MADE WITH LOVE, JUST FOR YOU <span class="tiny-star">✦</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-frame">
+          <div class="portrait-glow"></div>
+          <img src="https://i.ibb.co/JjhpJsdY/300cd509057c.jpg" alt="A favourite memory">
+          <div class="frame-caption"><span>my favourite view</span><b>♡</b></div>
+        </div>
+        <span class="float-note note-one">you are magic ✧</span>
+        <span class="float-note note-two">always & forever</span>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span>
+      </div>
+      <a class="scroll-cue" href="#letter"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="letter-section section-pad" id="letter">
+      <div class="section-kicker reveal">01 — A NOTE FROM ME</div>
+      <div class="letter-card reveal">
+        <div class="letter-deco">“</div>
+        <p class="script-intro">dear Chitra,</p>
+        <h2>Some people make<br>ordinary days <em>beautiful.</em></h2>
+        <p class="letter-body">And somehow, you make even the distance feel a little smaller. I hope this new chapter brings you gentle mornings, genuine smiles, exciting adventures, and countless reasons to feel proud of yourself. Thank you for being you. You deserve all the happiness this world can hold.</p>
+        <p class="signature">With all my love, <span>Denish ♡</span></p>
+        <div class="letter-stamp">FOR<br>YOU<br>✦</div>
+      </div>
+    </section>
+
+    <section class="cake-section section-pad">
+      <div class="section-kicker reveal">02 — MAKE A WISH</div>
+      <h2 class="section-title reveal">A little birthday <em>magic</em></h2>
+      <p class="section-desc reveal">Tap the cake and make your sweetest wish.</p>
+      <div class="cake-stage reveal" id="cakeStage">
+        <div class="cake-sparkles">✦　·　✧　·　✦</div>
+        <div class="cake">
+          <div class="candles"><div class="candle"><i class="flame"></i></div><div class="candle"><i class="flame"></i></div><div class="candle"><i class="flame"></i></div></div>
+          <div class="cake-top"></div><div class="cake-middle"><span class="icing">〰 〰 〰</span></div><div class="cake-bottom"><span class="berries">●　●　●</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <button id="wishBtn" class="wish-btn">Make a wish <span>✧</span></button>
+        <p id="wishMessage" class="wish-message">A wish just for you is floating into the universe.</p>
+      </div>
+    </section>
+
+    <section class="memories-section section-pad" id="memories">
+      <div class="section-kicker reveal">03 — LITTLE MOMENTS</div>
+      <h2 class="section-title reveal">A gallery of <em>you</em></h2>
+      <p class="section-desc reveal">Ten little windows into memories worth keeping.</p>
+      <div class="gallery">
+        <figure class="memory m1 reveal"><img src="https://i.ibb.co/JjhpJsdY/300cd509057c.jpg" alt="Memory one"><figcaption>01 <span>♡</span></figcaption></figure>
+        <figure class="memory m2 reveal"><img src="https://i.ibb.co/SwjK6BJv/ff70d9997513.jpg" alt="Memory two"><figcaption>02 <span>♡</span></figcaption></figure>
+        <figure class="memory m3 reveal"><img src="https://i.ibb.co/GQ5cSY4B/9c0085ea5b39.jpg" alt="Memory three"><figcaption>03 <span>♡</span></figcaption></figure>
+        <figure class="memory m4 reveal"><img src="https://i.ibb.co/MypHWqCR/b4c5473b82f0.jpg" alt="Memory four"><figcaption>04 <span>♡</span></figcaption></figure>
+        <figure class="memory m5 reveal"><img src="https://i.ibb.co/cSXDS313/9bc080620b2d.jpg" alt="Memory five"><figcaption>05 <span>♡</span></figcaption></figure>
+        <figure class="memory m6 reveal"><img src="https://i.ibb.co/RGgm9vbc/81eb74fc06e4.jpg" alt="Memory six"><figcaption>06 <span>♡</span></figcaption></figure>
+        <figure class="memory m7 reveal"><img src="https://i.ibb.co/k2j3GJcR/a318fac7be2b.jpg" alt="Memory seven"><figcaption>07 <span>♡</span></figcaption></figure>
+        <figure class="memory m8 reveal"><img src="https://i.ibb.co/PzcnJ0gv/20b143113b15.jpg" alt="Memory eight"><figcaption>08 <span>♡</span></figcaption></figure>
+        <figure class="memory m9 reveal"><img src="https://i.ibb.co/d4JkTFxv/7d715dd94a82.jpg" alt="Memory nine"><figcaption>09 <span>♡</span></figcaption></figure>
+        <figure class="memory m10 reveal"><img src="https://i.ibb.co/SLSf8mG/e53b4aae262d.jpg" alt="Memory ten"><figcaption>10 <span>♡</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="final-section section-pad" id="wish">
+      <div class="final-glow"></div>
+      <div class="section-kicker reveal">04 — ONE LAST THING</div>
+      <div class="final-content reveal">
+        <p class="script-intro">wherever life takes us...</p>
+        <h2>Keep shining,<br><em>birthday girl.</em></h2>
+        <p>May this year be as lovely, kind, and wonderful as your heart.</p>
+        <button class="primary-btn" id="heartsBtn">Send you a thousand hearts <span>♡</span></button>
+        <div class="big-heart">♥</div>
+        <p class="final-sign">Forever cheering for you — Denish</p>
+      </div>
+    </section>
+  </main>
+  <footer>DESIGNED WITH <span>♥</span> FOR CHITRA · NOVEMBER 30, 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
